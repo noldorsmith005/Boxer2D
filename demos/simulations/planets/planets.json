@@ -1,0 +1,407 @@
+{
+  "world": {
+    "gravity": {
+      "x": 0,
+      "y": 0
+    },
+    "drag": 0,
+    "gravitationalConstant": 288,
+    "bounds": {
+      "x": -640,
+      "y": -360,
+      "w": 1280,
+      "h": 720
+    },
+    "boundsEnabled": false,
+    "boundsRestitution": 0.9,
+    "floorFriction": 0,
+    "subSteps": 32,
+    "timeScale": 1
+  },
+  "staticBodies": [],
+  "kinematicBodies": [
+    {
+      "id": 1,
+      "shape": "Circle",
+      "x": 0,
+      "y": -0.121094,
+      "rx": 51.7695,
+      "ry": 51.7695,
+      "vx": 0,
+      "vy": 0,
+      "mass": 20000,
+      "density": 1,
+      "gravity": 20000,
+      "rigidity": 0.5,
+      "colliding": true,
+      "isFixed": true,
+      "rotSpeed": 0,
+      "rotation": 0,
+      "color": {
+        "r": 255,
+        "g": 205,
+        "b": 45,
+        "a": 255
+      },
+      "outlineColor": {
+        "r": 255,
+        "g": 245,
+        "b": 180,
+        "a": 230
+      },
+      "outlineThickness": 2
+    },
+    {
+      "id": 2,
+      "shape": "Circle",
+      "x": 439.875,
+      "y": 254.188,
+      "rx": 32.5117,
+      "ry": 32.5117,
+      "vx": 0,
+      "vy": 0,
+      "mass": 30,
+      "density": 1,
+      "gravity": 0,
+      "rigidity": 0.85,
+      "colliding": true,
+      "isFixed": false,
+      "rotSpeed": 0,
+      "rotation": 0,
+      "color": {
+        "r": 235,
+        "g": 75,
+        "b": 75,
+        "a": 255
+      },
+      "outlineColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "outlineThickness": 0
+    }
+  ],
+  "renderObjects": [
+    {
+      "type": "Circle",
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 100,
+      "innerRadius": 0,
+      "outerRadius": 0,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 70,
+        "g": 95,
+        "b": 130,
+        "a": 22
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1
+    },
+    {
+      "type": "Circle",
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 160,
+      "innerRadius": 0,
+      "outerRadius": 0,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 70,
+        "g": 95,
+        "b": 130,
+        "a": 22
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1
+    },
+    {
+      "type": "Circle",
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 220,
+      "innerRadius": 0,
+      "outerRadius": 0,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 70,
+        "g": 95,
+        "b": 130,
+        "a": 22
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1
+    },
+    {
+      "type": "Circle",
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 280,
+      "innerRadius": 0,
+      "outerRadius": 0,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 70,
+        "g": 95,
+        "b": 130,
+        "a": 22
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1
+    },
+    {
+      "type": "Circle",
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 340,
+      "innerRadius": 0,
+      "outerRadius": 0,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 70,
+        "g": 95,
+        "b": 130,
+        "a": 22
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1
+    },
+    {
+      "type": "Glow",
+      "targetBodyId": 1,
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 0,
+      "innerRadius": 23,
+      "outerRadius": 33,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 255,
+        "g": 180,
+        "b": 20,
+        "a": 35
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1,
+      "pulseSpeed": 2.5
+    },
+    {
+      "type": "Glow",
+      "targetBodyId": 1,
+      "x": 0,
+      "y": 0,
+      "p1": {
+        "x": 0,
+        "y": 0
+      },
+      "p2": {
+        "x": 0,
+        "y": 0
+      },
+      "p3": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "x": 0,
+        "y": 0
+      },
+      "radius": 0,
+      "innerRadius": 33,
+      "outerRadius": 44,
+      "cornerRadius": 4,
+      "rotation": 0,
+      "color": {
+        "r": 255,
+        "g": 220,
+        "b": 50,
+        "a": 20
+      },
+      "secondaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "tertiaryColor": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 255
+      },
+      "lifetime": -1,
+      "pulseSpeed": 2.5
+    }
+  ]
+}

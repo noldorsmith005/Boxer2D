@@ -1,0 +1,68 @@
+# ==============================================================================
+# Boxer 2D Engine - .gitignore
+# ==============================================================================
+
+# External SDL3 package in lib
+/lib/sdl3/
+
+# Build outputs, objects, and binaries
+/bin/
+build/
+cmake-build-*/
+*.o
+*.obj
+*.gch
+*.pch
+*.dSYM/
+*.dylib
+*.so
+*.a
+*.dll
+*.exe
+*.out
+*.bin
+
+# Demo executable binaries
+demos/geodash/geodash
+demos/tetris/tetris
+demos/simulations/balls/balls
+demos/simulations/pendulum/double_pendulum
+demos/simulations/planets/planets
+
+# MSVC & Windows debug symbols
+*.pdb
+*.ilk
+*.idb
+.vs/
+
+# Crash dumps & core files
+core
+*.core
+vgcore.*
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+ehthumbs.db
+Thumbs.db
+
+# IDE & Language Server files
+.vscode/
+.idea/
+.clangd/
+*.sublime-project
+*.sublime-workspace
+.cache/
+compile_commands.json
+
+# Editor temporary, swap, and backup files
+*~
+*.swp
+*.swo
+*.bak
+\#*\#

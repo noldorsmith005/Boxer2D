@@ -1,0 +1,158 @@
+{
+  "world": {
+    "gravity": {
+      "x": 0,
+      "y": 600
+    },
+    "drag": 0,
+    "gravitationalConstant": 0,
+    "bounds": {
+      "x": -640,
+      "y": -360,
+      "w": 1280,
+      "h": 720
+    },
+    "boundsEnabled": false,
+    "boundsRestitution": 0.8,
+    "floorFriction": 0.2,
+    "subSteps": 32,
+    "timeScale": 1
+  },
+  "staticBodies": [
+    {
+      "id": 1,
+      "shape": "RoundedRectangle",
+      "x": 0,
+      "y": -135,
+      "rx": 35,
+      "ry": 12,
+      "rotation": 0,
+      "friction": 0.25,
+      "color": {
+        "r": 45,
+        "g": 55,
+        "b": 75,
+        "a": 255
+      },
+      "outlineColor": {
+        "r": 100,
+        "g": 140,
+        "b": 190,
+        "a": 220
+      },
+      "outlineThickness": 2
+    }
+  ],
+  "kinematicBodies": [
+    {
+      "id": 2,
+      "shape": "Circle",
+      "x": 150,
+      "y": -120,
+      "rx": 16,
+      "ry": 16,
+      "vx": 0,
+      "vy": 0,
+      "mass": 4,
+      "density": 1,
+      "rigidity": 0.9,
+      "colliding": false,
+      "isFixed": false,
+      "trailLifetime": 0,
+      "color": {
+        "r": 45,
+        "g": 205,
+        "b": 240,
+        "a": 255
+      },
+      "outlineColor": {
+        "r": 160,
+        "g": 240,
+        "b": 255,
+        "a": 230
+      },
+      "outlineThickness": 2
+    },
+    {
+      "id": 3,
+      "shape": "Circle",
+      "x": 280,
+      "y": -120,
+      "rx": 14,
+      "ry": 14,
+      "vx": 0,
+      "vy": 0,
+      "mass": 2.5,
+      "density": 1,
+      "rigidity": 0.9,
+      "colliding": false,
+      "isFixed": false,
+      "trailLifetime": 14,
+      "color": {
+        "r": 255,
+        "g": 95,
+        "b": 65,
+        "a": 255
+      },
+      "outlineColor": {
+        "r": 255,
+        "g": 185,
+        "b": 170,
+        "a": 230
+      },
+      "outlineThickness": 2
+    }
+  ],
+  "joints": [
+    {
+      "id": 1,
+      "bodyAId": 0,
+      "bodyBId": 2,
+      "localAnchorA": {
+        "x": 0,
+        "y": -120
+      },
+      "localAnchorB": {
+        "x": 0,
+        "y": 0
+      },
+      "length": 150,
+      "stiffness": 1,
+      "damping": 0,
+      "compliance": 0,
+      "color": {
+        "r": 200,
+        "g": 215,
+        "b": 235,
+        "a": 240
+      },
+      "thickness": 4,
+      "visible": true
+    },
+    {
+      "id": 2,
+      "bodyAId": 2,
+      "bodyBId": 3,
+      "localAnchorA": {
+        "x": 0,
+        "y": 0
+      },
+      "localAnchorB": {
+        "x": 0,
+        "y": 0
+      },
+      "length": 130,
+      "stiffness": 1,
+      "damping": 0,
+      "compliance": 0,
+      "color": {
+        "r": 220,
+        "g": 225,
+        "b": 240,
+        "a": 240
+      },
+      "thickness": 3.5,
+      "visible": true
+    }
+  ]
+}
